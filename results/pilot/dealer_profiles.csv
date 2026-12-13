@@ -1,0 +1,5 @@
+profile,mode,subtype,dealers,tolerance_ticks,buy_limit,buy_fills_in_test,sell_limit,sell_fills_in_test
+A1,A,1,7,0,82001,1,81999,1
+A2,A,2,5,1,82002,2,81998,2
+B1,B,1,5,2,82003,3,81997,3
+B2,B,2,3,3,82004,4,81996,4

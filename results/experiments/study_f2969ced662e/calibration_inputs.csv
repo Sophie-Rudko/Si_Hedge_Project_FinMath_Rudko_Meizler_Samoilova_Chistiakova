@@ -1,0 +1,5 @@
+name,value,unit,source
+V0,82030.0,RUB per contract,Median SiZ5 close
+sigma_V,0.0003475058751602909,one-minute log-return SD,SiZ5 five-minute SD / sqrt(5)
+market_warmup_opening_vol,0.0665,annual fraction,Market block setup and report section 4
+quote_weight,0.55,fraction,SiZ5 calibration search

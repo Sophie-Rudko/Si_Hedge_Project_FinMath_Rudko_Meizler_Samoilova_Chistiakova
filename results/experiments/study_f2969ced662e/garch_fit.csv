@@ -1,0 +1,2 @@
+omega,alpha,beta,persistence,n_returns,n_sessions,n_segments,converged,train_contract,first_date,last_date,return_unit,forecast_unit,forecast_id
+2.491218135832724e-09,0.12522825321447703,0.8697120011178879,0.994940254332365,15296,64,64,True,SiZ5,2025-09-19,2025-12-17,one-minute log return in decimal units,annual standard deviation in decimal units,SiZ5_GARCH11_9f05b8dba9b0e7ca832f599824f87f57e471c961d9daf567f80bbe3e817e4bda

@@ -1,0 +1,4 @@
+hypothesis,test,unit,n,effect,statistic,ci_low,ci_high,p_raw,status,positive_pairs,tied_pairs,missing_pairs,mean_turnover_difference_rub,mode,p_holm,holm_decision
+H1,One-sided paired t,bp,30,0.6619364720652013,7.485187274178455,0.4810709780852815,0.8428019660451211,1.4985720025365003e-08,Test computed,,,,,study,1.4985720025365003e-08,Reject H0
+H2,One-sided exact sign,fraction of non-tied pairs,30,1.0,30.0,0.8842966917779722,1.0,9.313225746154785e-10,Test computed,30.0,0.0,0.0,589743090.8666667,study,1.862645149230957e-09,Reject H0
+H3,One-sided one-sample t,percentage points per unit depth,30,7.847312096720545,43.07821687212048,7.474744324035729,8.21987986940536,3.826181131509037e-28,Test computed,,,,,study,1.147854339452711e-27,Reject H0

@@ -1,0 +1,2 @@
+property,benchmark,historical_lower_95,market_mean_lower_95,market_mean_minus_historical,market_paths,measured_sessions,mode,status
+SiH6 and market one-minute Pearson kurtosis,3,6.676341645543646,12.007313324713914,-6.728337169933804,30,20,study,Minute heavy-tail criterion met

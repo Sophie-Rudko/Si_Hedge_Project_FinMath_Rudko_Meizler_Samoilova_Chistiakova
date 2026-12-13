@@ -1,0 +1,181 @@
+seed,metric,measure,trend_on,randomized,paired_difference
+101,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.1728936187282138,0.14225363689426712,0.030639981833946672
+101,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.009510350549559652,-0.009510350549559652,0.0
+101,mean_spread_rub,"Mean quoted spread, RUB",6.214963119072708,6.125104427736007,0.08985869133670121
+101,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.953541666666666,29.344791666666666,-0.39124999999999943
+101,orders_submitted,"All submitted orders, count",987398.0,944286.0,43112.0
+101,chartist_orders_submitted,"Chartist orders, count",21812.0,21715.0,97.0
+102,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.1298498304193954,0.11047471061161272,0.019375119807782684
+102,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.014240696919872757,-0.014240696919872757,0.0
+102,mean_spread_rub,"Mean quoted spread, RUB",5.755231452124287,5.74749373433584,0.007737717788447007
+102,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.973958333333332,29.031458333333333,-0.057500000000000995
+102,orders_submitted,"All submitted orders, count",996380.0,959114.0,37266.0
+102,chartist_orders_submitted,"Chartist orders, count",21976.0,21872.0,104.0
+103,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14215335721741867,0.15717356051376868,-0.01502020329635001
+103,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.008305342214454644,-0.008305342214454644,0.0
+103,mean_spread_rub,"Mean quoted spread, RUB",5.568449873631002,5.350990615224192,0.21745925840681046
+103,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.198125,29.249375,-0.051249999999999574
+103,orders_submitted,"All submitted orders, count",1035572.0,971671.0,63901.0
+103,chartist_orders_submitted,"Chartist orders, count",21960.0,22054.0,-94.0
+104,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14592699999882658,0.1383171088920726,0.007609891106753974
+104,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.000701139395953625,-0.000701139395953625,0.0
+104,mean_spread_rub,"Mean quoted spread, RUB",6.001053740779768,6.06920992286846,-0.06815618208869179
+104,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.569166666666668,29.308333333333334,-0.7391666666666659
+104,orders_submitted,"All submitted orders, count",955881.0,937718.0,18163.0
+104,chartist_orders_submitted,"Chartist orders, count",22035.0,22068.0,-33.0
+105,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16188055331225365,0.15337273869764284,0.008507814614610809
+105,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.0012471471244104627,0.0012471471244104627,0.0
+105,mean_spread_rub,"Mean quoted spread, RUB",6.5894849785407725,6.59719606612262,-0.007711087581847131
+105,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.174375,28.834791666666668,-0.6604166666666664
+105,orders_submitted,"All submitted orders, count",937566.0,926639.0,10927.0
+105,chartist_orders_submitted,"Chartist orders, count",21689.0,21575.0,114.0
+106,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.15520963288053338,0.13449386547374537,0.020715767406788016
+106,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.01616178645256822,0.01616178645256822,0.0
+106,mean_spread_rub,"Mean quoted spread, RUB",5.690481193528052,5.970625,-0.2801438064719477
+106,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.095833333333335,29.24125,-0.14541666666666586
+106,orders_submitted,"All submitted orders, count",1018710.0,965268.0,53442.0
+106,chartist_orders_submitted,"Chartist orders, count",21840.0,21743.0,97.0
+107,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.1733991373323016,0.14938860641004115,0.024010530922260465
+107,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.010078928314914328,-0.010078928314914328,0.0
+107,mean_spread_rub,"Mean quoted spread, RUB",6.7601259181532,6.721793534932221,0.03833238322097898
+107,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.340625,30.064166666666665,-0.7235416666666659
+107,orders_submitted,"All submitted orders, count",957378.0,941030.0,16348.0
+107,chartist_orders_submitted,"Chartist orders, count",21836.0,21871.0,-35.0
+108,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16566351357849424,0.14716105781036037,0.018502455768133863
+108,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.011424508377297903,0.011424508377297903,0.0
+108,mean_spread_rub,"Mean quoted spread, RUB",6.797883826387389,7.231620718462824,-0.43373689207543453
+108,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.024583333333332,28.80270833333333,-0.7781249999999993
+108,orders_submitted,"All submitted orders, count",937370.0,918721.0,18649.0
+108,chartist_orders_submitted,"Chartist orders, count",21952.0,21809.0,143.0
+109,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.17001039564186626,0.13367610408695965,0.03633429155490661
+109,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.006105235123198509,-0.006105235123198509,0.0
+109,mean_spread_rub,"Mean quoted spread, RUB",5.7579123873401805,5.806834757241092,-0.04892236990091181
+109,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.816666666666666,28.356666666666666,-0.5399999999999991
+109,orders_submitted,"All submitted orders, count",966229.0,930944.0,35285.0
+109,chartist_orders_submitted,"Chartist orders, count",21788.0,21754.0,34.0
+110,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14654353070310921,0.15063540171071707,-0.004091871007607856
+110,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.011062789105892836,-0.011062789105892836,0.0
+110,mean_spread_rub,"Mean quoted spread, RUB",5.955208113247412,6.534031413612565,-0.5788233003651531
+110,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.180208333333333,29.463541666666668,-0.283333333333335
+110,orders_submitted,"All submitted orders, count",949838.0,933748.0,16090.0
+110,chartist_orders_submitted,"Chartist orders, count",21937.0,21891.0,46.0
+111,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.15899438274042224,0.15446781679512553,0.004526565945296712
+111,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.018511734658742427,0.018511734658742427,0.0
+111,mean_spread_rub,"Mean quoted spread, RUB",6.21508086536442,6.09032123487693,0.12475963048748984
+111,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.33395833333333,29.766458333333333,-0.432500000000001
+111,orders_submitted,"All submitted orders, count",947753.0,938562.0,9191.0
+111,chartist_orders_submitted,"Chartist orders, count",21851.0,21852.0,-1.0
+112,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.12556574454677666,0.14111320180505002,-0.015547457258273362
+112,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.0020259560875656624,0.0020259560875656624,0.0
+112,mean_spread_rub,"Mean quoted spread, RUB",6.068641769246819,5.875416666666666,0.19322510258015235
+112,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.75979166666667,29.845416666666665,-0.08562499999999673
+112,orders_submitted,"All submitted orders, count",1002542.0,965371.0,37171.0
+112,chartist_orders_submitted,"Chartist orders, count",21905.0,21830.0,75.0
+113,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16636256501422358,0.18765462958146775,-0.021292064567244168
+113,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.007786821494316126,-0.007786821494316126,0.0
+113,mean_spread_rub,"Mean quoted spread, RUB",6.1974321195537785,5.668889351948323,0.5285427676054555
+113,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.8975,28.495625,-0.5981249999999996
+113,orders_submitted,"All submitted orders, count",983440.0,946564.0,36876.0
+113,chartist_orders_submitted,"Chartist orders, count",21838.0,21820.0,18.0
+114,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14351373009958696,0.155187043981794,-0.011673313882207048
+114,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.007043915857100969,-0.007043915857100969,0.0
+114,mean_spread_rub,"Mean quoted spread, RUB",6.512707414408737,6.246601129470822,0.26610628493791566
+114,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.643125,29.455833333333334,-0.8127083333333331
+114,orders_submitted,"All submitted orders, count",965288.0,947292.0,17996.0
+114,chartist_orders_submitted,"Chartist orders, count",22089.0,22042.0,47.0
+115,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.15430030277669762,0.16621157005185164,-0.011911267275154014
+115,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.022836527149159454,0.022836527149159454,0.0
+115,mean_spread_rub,"Mean quoted spread, RUB",5.635089920535341,5.449426485922836,0.185663434612505
+115,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.635,29.008125,-0.37312499999999815
+115,orders_submitted,"All submitted orders, count",961812.0,946893.0,14919.0
+115,chartist_orders_submitted,"Chartist orders, count",21913.0,21849.0,64.0
+116,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.17812215430456355,0.15500569358543098,0.023116460719132564
+116,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.015306319672464479,0.015306319672464479,0.0
+116,mean_spread_rub,"Mean quoted spread, RUB",6.226274258903818,7.095964875601087,-0.8696906166972695
+116,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.620208333333334,28.264166666666668,-0.6439583333333339
+116,orders_submitted,"All submitted orders, count",931430.0,909761.0,21669.0
+116,chartist_orders_submitted,"Chartist orders, count",21559.0,21544.0,15.0
+117,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.1574749444711943,0.16198992994668163,-0.004514985475487315
+117,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.007936384060611716,-0.007936384060611716,0.0
+117,mean_spread_rub,"Mean quoted spread, RUB",6.645361265498076,6.007921617677715,0.6374396478203614
+117,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.645208333333333,28.660833333333333,-1.015625
+117,orders_submitted,"All submitted orders, count",951333.0,937100.0,14233.0
+117,chartist_orders_submitted,"Chartist orders, count",21927.0,21846.0,81.0
+118,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.13954085257873083,0.1586474162484698,-0.01910656366973898
+118,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.008330061359273505,-0.008330061359273505,0.0
+118,mean_spread_rub,"Mean quoted spread, RUB",5.82437275985663,5.7379310344827585,0.08644172537387185
+118,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.840208333333333,28.635416666666668,-0.7952083333333348
+118,orders_submitted,"All submitted orders, count",955742.0,925979.0,29763.0
+118,chartist_orders_submitted,"Chartist orders, count",22051.0,21962.0,89.0
+119,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16839513308738416,0.17574768224503468,-0.0073525491576505175
+119,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.01867280298991195,0.01867280298991195,0.0
+119,mean_spread_rub,"Mean quoted spread, RUB",6.344283006948832,5.987700646237232,0.35658236071159966
+119,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.445,29.23375,-0.7887500000000003
+119,orders_submitted,"All submitted orders, count",985544.0,959798.0,25746.0
+119,chartist_orders_submitted,"Chartist orders, count",21958.0,22029.0,-71.0
+120,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16943269492469457,0.13664197981599446,0.0327907151087001
+120,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.002065788018635671,-0.002065788018635671,0.0
+120,mean_spread_rub,"Mean quoted spread, RUB",5.896935348446683,5.819224353628023,0.07771099481866006
+120,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.448333333333334,29.657916666666665,-0.209583333333331
+120,orders_submitted,"All submitted orders, count",1013237.0,973721.0,39516.0
+120,chartist_orders_submitted,"Chartist orders, count",21812.0,21731.0,81.0
+121,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.13120420697306415,0.1284480723335179,0.0027561346395462427
+121,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.019604211259915287,0.019604211259915287,0.0
+121,mean_spread_rub,"Mean quoted spread, RUB",5.415,5.3445833333333335,0.07041666666666657
+121,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.997083333333332,30.230625,-0.23354166666666742
+121,orders_submitted,"All submitted orders, count",1001048.0,976474.0,24574.0
+121,chartist_orders_submitted,"Chartist orders, count",22061.0,21982.0,79.0
+122,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16247861260405658,0.17372527306055624,-0.011246660456499663
+122,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.010983217314289423,0.010983217314289423,0.0
+122,mean_spread_rub,"Mean quoted spread, RUB",5.914419197281801,5.659765788373066,0.25465340890873556
+122,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.21625,28.692291666666666,-0.47604166666666714
+122,orders_submitted,"All submitted orders, count",1018453.0,984544.0,33909.0
+122,chartist_orders_submitted,"Chartist orders, count",21786.0,21766.0,20.0
+123,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.12081026250329263,0.10469232110961088,0.01611794139368175
+123,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.0035516221012551166,-0.0035516221012551166,0.0
+123,mean_spread_rub,"Mean quoted spread, RUB",7.339769150052466,6.437473947478116,0.9022952025743498
+123,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.696041666666666,29.987916666666667,-0.291875000000001
+123,orders_submitted,"All submitted orders, count",983265.0,952932.0,30333.0
+123,chartist_orders_submitted,"Chartist orders, count",21769.0,21778.0,-9.0
+124,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16398009323482723,0.16321469053046364,0.0007654027043635936
+124,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.004692430689474065,0.004692430689474065,0.0
+124,mean_spread_rub,"Mean quoted spread, RUB",6.513399451361047,6.6192564745196325,-0.10585702315858558
+124,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.080625,28.748125,-0.6675000000000004
+124,orders_submitted,"All submitted orders, count",963831.0,938559.0,25272.0
+124,chartist_orders_submitted,"Chartist orders, count",21864.0,21865.0,-1.0
+125,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14983704344041623,0.14504974649979283,0.004787296940623409
+125,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.00812087327079712,-0.00812087327079712,0.0
+125,mean_spread_rub,"Mean quoted spread, RUB",5.610842613994537,5.277928586343704,0.33291402765083244
+125,mean_volume_lots_per_minute,"Mean traded volume, lots/min",29.195416666666667,29.856666666666666,-0.661249999999999
+125,orders_submitted,"All submitted orders, count",996382.0,999960.0,-3578.0
+125,chartist_orders_submitted,"Chartist orders, count",21767.0,21676.0,91.0
+126,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.16413583450181946,0.1606466340725131,0.003489200429306366
+126,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.006870713229820411,-0.006870713229820411,0.0
+126,mean_spread_rub,"Mean quoted spread, RUB",6.68231278002987,6.5719063545150505,0.11040642551481916
+126,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.140416666666667,29.02625,-0.8858333333333341
+126,orders_submitted,"All submitted orders, count",951353.0,948376.0,2977.0
+126,chartist_orders_submitted,"Chartist orders, count",21920.0,21826.0,94.0
+127,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.1575394782140431,0.13957245817054048,0.01796702004350262
+127,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",0.00242606976087898,0.00242606976087898,0.0
+127,mean_spread_rub,"Mean quoted spread, RUB",5.6110641891891895,5.403970741901777,0.20709344728741286
+127,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.11541666666667,28.904583333333335,-0.7891666666666666
+127,orders_submitted,"All submitted orders, count",957558.0,941552.0,16006.0
+127,chartist_orders_submitted,"Chartist orders, count",22132.0,22155.0,-23.0
+128,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.10953713660241592,0.11752850752297742,-0.0079913709205615
+128,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.026121801314943894,-0.026121801314943894,0.0
+128,mean_spread_rub,"Mean quoted spread, RUB",6.608584240871236,6.716917922948074,-0.10833368207683769
+128,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.132916666666667,28.633333333333333,-0.5004166666666663
+128,orders_submitted,"All submitted orders, count",955950.0,928679.0,27271.0
+128,chartist_orders_submitted,"Chartist orders, count",21998.0,22043.0,-45.0
+129,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.14548847909401666,0.15168124129025087,-0.006192762196234214
+129,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.017363538460087227,-0.017363538460087227,0.0
+129,mean_spread_rub,"Mean quoted spread, RUB",6.778435517970402,6.577670917833996,0.20076460013640585
+129,mean_volume_lots_per_minute,"Mean traded volume, lots/min",28.379583333333333,28.777708333333333,-0.3981250000000003
+129,orders_submitted,"All submitted orders, count",970244.0,950866.0,19378.0
+129,chartist_orders_submitted,"Chartist orders, count",21942.0,21932.0,10.0
+130,market_abs_return_acf_1,"Market ACF of absolute returns, lag 1",0.21117384899454664,0.1679120734768455,0.043261775517701134
+130,news_abs_return_acf_1,"Fundamental ACF of absolute returns, lag 1",-0.002664640279187381,-0.002664640279187381,0.0
+130,mean_spread_rub,"Mean quoted spread, RUB",6.153083225528245,5.951188986232791,0.20189423929545391
+130,mean_volume_lots_per_minute,"Mean traded volume, lots/min",27.878541666666667,28.938958333333332,-1.060416666666665
+130,orders_submitted,"All submitted orders, count",939110.0,931637.0,7473.0
+130,chartist_orders_submitted,"Chartist orders, count",21713.0,21719.0,-6.0
