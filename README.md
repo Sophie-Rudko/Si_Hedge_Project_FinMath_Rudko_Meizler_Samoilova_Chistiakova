@@ -1,4 +1,4 @@
-# Si_Hedge_Project_FinMath
+# FinMath Final Project: Full versus Threshold-Based Delta Hedging of Currency Futures Options under Transaction Costs and Limited Liquidity
 
 Financial Mathematics project at HSE University. We compare full delta hedging with a five-lot threshold rule for a synthetic intraday call on Si, the USD/RUB futures contract traded on the Moscow Exchange. We first replay both rules on historical prices with orders filled at the next minute's open, then compare them in an agent-based order book where dealers compete for available lots and orders can fill partially.
 
@@ -34,6 +34,8 @@ Financial Mathematics project at HSE University. We compare full delta hedging w
 | [results/control/](results/control/) | The approved Part 3 control run |
 | [results/reproduced/](results/reproduced/) | New exports created when Parts 1–3 are rerun |
 | [results/experiments/](results/experiments/) | Saved runs, result tables, figures and the separate one-minute supplement |
+| [report/](report/) | The final report |
+| [presentation/](presentation/) | The presentation for the oral defence |
 
 ## How to run locally
 
